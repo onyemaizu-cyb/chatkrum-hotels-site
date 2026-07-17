@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rate Your Stay — Chatkrum Hotel</title>
+<meta name="description" content="Share feedback about your stay at Chatkrum Hotel, Lugbe, Abuja.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,600&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topbar">
+  <div class="topbar-inner">
+    <span>📍 Plot 255 Mopa Street, Off Airport Road, Lugbe, Abuja</span>
+    <div class="topbar-links">
+      <a href="tel:+2348066095482">+234 806 609 5482</a>
+      <a href="mailto:chatkrumgroup@outlook.com">chatkrumgroup@outlook.com</a>
+      <a href="contact.html">Get Directions →</a>
+    </div>
+  </div>
+</div>
+<header>
+  <nav>
+    <a href="index.html" class="logo"><img src="images/logo.png" alt="Chatkrum Hotel logo" style="height:34px;"> Chatkrum <span>Hotel</span></a>
+    <div class="navlinks">
+      <a href="index.html">Home</a>
+      <a href="rooms.html">Rooms & Rates</a>
+      <a href="facilities.html">Facilities</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="nav-actions">
+      <a href="booking.html" class="btn btn-dark desktop">Check Availability</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu"><span></span></button>
+    </div>
+  </nav>
+</header>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">Home</a>
+  <a href="rooms.html">Rooms & Rates</a>
+  <a href="facilities.html">Facilities</a>
+  <a href="contact.html">Contact</a>
+  <a href="booking.html" class="btn btn-dark btn-full">Check Availability</a>
+  <p class="small muted" style="margin-top:16px">Open 24/7 • +234 806 609 5482</p>
+</div>
+
+<section class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow gold">Guest feedback</p>
+    <h1>Rate Your Stay</h1>
+    <p>Tell us how your stay went, it helps us improve and helps other guests know what to expect.</p>
+    <p class="breadcrumb"><a href="index.html">Home</a> / Rate Your Stay</p>
+  </div>
+</section>
+
+<section style="padding-bottom:36px;">
+  <div class="wrap" style="max-width:640px;">
+    <a href="https://www.google.com/maps/search/?api=1&query=Chatkrum+Hotel+Plot+255+Mopa+Street+Lugbe+Abuja" target="_blank" rel="noopener" style="text-decoration:none; color:inherit;">
+      <div style="background:var(--white); border:1px solid var(--line); border-radius:6px; padding:18px 22px; display:flex; align-items:center; gap:14px;">
+        <span style="font-size:1.6rem; font-weight:700; color:var(--brick);">3.9</span>
+        <div>
+          <p style="font-size:0.9rem; font-weight:600;">★★★★☆ &nbsp;22 Google reviews</p>
+          <p class="small muted">See what guests are saying on Google →</p>
+        </div>
+      </div>
+    </a>
+  </div>
+</section>
+
+<section style="padding-top:0;">
+  <div class="wrap" style="max-width:640px;">
+    <div class="booking-card" style="margin:0; max-width:none;">
+      <form id="reviewForm">
+        <div style="margin-bottom:22px; text-align:center;">
+          <label style="display:block; margin-bottom:10px;">Your rating</label>
+          <div id="starRow" style="display:flex; justify-content:center; gap:8px; font-size:2rem; cursor:pointer;">
+            <span class="star" data-value="1">☆</span>
+            <span class="star" data-value="2">☆</span>
+            <span class="star" data-value="3">☆</span>
+            <span class="star" data-value="4">☆</span>
+            <span class="star" data-value="5">☆</span>
+          </div>
+          <p id="ratingLabel" class="small muted" style="margin-top:6px;">Tap to rate</p>
+        </div>
+        <div class="form-row">
+          <div>
+            <label for="rname">Full name</label>
+            <input type="text" id="rname" required placeholder="Your name">
+          </div>
+          <div>
+            <label for="rroom">Room type stayed in</label>
+            <select id="rroom">
+              <option>Standard Room</option>
+              <option>Deluxe Room</option>
+              <option>Executive Room</option>
+              <option>Suite</option>
+            </select>
+          </div>
+        </div>
+        <div style="margin-bottom:16px;">
+          <label for="rcomment">Your feedback</label>
+          <textarea id="rcomment" required placeholder="Tell us about your stay..." style="min-height:110px;"></textarea>
+        </div>
+        <div class="btn-group">
+          <button type="button" id="rWaBtn" class="submit-btn">Send via WhatsApp</button>
+          <button type="submit" id="rEmailBtn" class="submit-btn email-btn">Send via Email</button>
+        </div>
+        <p class="form-note">Your feedback goes straight to our team, thank you for taking the time.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo" style="color:var(--cream)"><img src="images/logo.png" alt="Chatkrum Hotel logo" style="height:34px; background:var(--cream); border-radius:6px; padding:2px;"> Chatkrum <span style="color:var(--gold-2)">Hotel</span></a>
+        <p>A hotel off Airport Road, Lugbe. Clean rooms, warm service, secure stay, five minutes from Abuja Airport.</p>
+        <div class="social-row"><a class="social-ic" href="https://wa.me/2348066095482" target="_blank" rel="noopener" title="WhatsApp">wa</a><a class="social-ic" href="tel:+2348066095482" title="Call">☎</a><a class="social-ic" href="mailto:chatkrumgroup@outlook.com" title="Email">✉</a><a class="social-ic" href="https://www.facebook.com/share/1Us7btaBim/" target="_blank" rel="noopener" title="Facebook">📘</a><a class="social-ic" href="https://www.instagram.com/chatkrum_hotel?igsh=a25mODVzNTdtNndm&utm_source=qr" target="_blank" rel="noopener" title="Instagram">📷</a><a class="social-ic" href="https://www.tiktok.com/@chatkrum.hotel?_r=1&_t=ZS-986zaMjvG8T" target="_blank" rel="noopener" title="TikTok">🎵</a></div>
+      </div>
+      <div class="footer-col"><h5>Stay</h5><ul><li><a href="rooms.html">All rooms</a></li><li><a href="room-standard.html">Standard Room</a></li><li><a href="room-deluxe.html">Deluxe Room</a></li><li><a href="room-executive.html">Executive Room</a></li><li><a href="room-suite.html">Suite</a></li></ul></div>
+      <div class="footer-col"><h5>Explore</h5><ul><li><a href="facilities.html">Facilities</a></li><li><a href="reviews.html">Rate your stay</a></li><li><a href="booking.html">Book a room</a></li><li><a href="contact.html">Location & contact</a></li></ul></div>
+      <div class="footer-col"><h5>Contact</h5><ul><li><a href="contact.html">Plot 255 Mopa Street, Lugbe, Abuja</a></li><li><a href="tel:+2348066095482">+234 806 609 5482</a></li><li><a href="mailto:chatkrumgroup@outlook.com">chatkrumgroup@outlook.com</a></li><li style="margin-top:10px"><a href="booking.html" class="btn btn-primary" style="padding:10px 16px">Request a stay</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Chatkrum Hotel. All rights reserved.</span><span>Abuja, Nigeria</span></div>
+  </div>
+</footer>
+<a href="https://wa.me/2348066095482?text=Hi%20Chatkrum%20Hotel%2C%20I%27d%20like%20to%20make%20an%20enquiry" class="wa-float" title="Chat on WhatsApp" target="_blank" rel="noopener">💬</a>
+<script src="script.js"></script>
+
+<script>
+  const rWaNumber = "2348066095482";
+  const rHotelEmail = "chatkrumgroup@outlook.com";
+  let selectedRating = 0;
+
+  const stars = document.querySelectorAll('#starRow .star');
+  const ratingLabel = document.getElementById('ratingLabel');
+  const labels = { 1: 'Poor', 2: 'Fair', 3: 'Good', 4: 'Very good', 5: 'Excellent' };
+
+  function paintStars(value){
+    stars.forEach(s => {
+      s.textContent = parseInt(s.dataset.value) <= value ? '★' : '☆';
+      s.style.color = parseInt(s.dataset.value) <= value ? '#C9973C' : 'inherit';
+    });
+  }
+
+  stars.forEach(s => {
+    s.addEventListener('click', function(){
+      selectedRating = parseInt(this.dataset.value);
+      paintStars(selectedRating);
+      ratingLabel.textContent = `${selectedRating}/5 — ${labels[selectedRating]}`;
+    });
+  });
+
+  function getReviewData(){
+    return {
+      name: document.getElementById('rname').value,
+      room: document.getElementById('rroom').value,
+      comment: document.getElementById('rcomment').value,
+      rating: selectedRating || 0,
+    };
+  }
+
+  function sendReview(method){
+    if (selectedRating === 0){
+      ratingLabel.textContent = 'Please select a rating first';
+      ratingLabel.style.color = '#9A4B33';
+      return;
+    }
+    const d = getReviewData();
+    const stars = '★'.repeat(d.rating) + '☆'.repeat(5 - d.rating);
+    if (method === 'whatsapp'){
+      const message = `Hi, I'd like to share feedback about my stay.%0A%0AName: ${encodeURIComponent(d.name)}%0ARoom: ${encodeURIComponent(d.room)}%0ARating: ${encodeURIComponent(stars)} (${d.rating}/5)%0AFeedback: ${encodeURIComponent(d.comment)}`;
+      window.open(`https://wa.me/${rWaNumber}?text=${message}`, '_blank');
+    } else {
+      const subject = encodeURIComponent(`Guest feedback: ${d.rating}/5 stars`);
+      const body = encodeURIComponent(`Name: ${d.name}\nRoom: ${d.room}\nRating: ${stars} (${d.rating}/5)\nFeedback: ${d.comment}`);
+      window.location.href = `mailto:${rHotelEmail}?subject=${subject}&body=${body}`;
+    }
+  }
+
+  document.getElementById('rWaBtn').addEventListener('click', function(){
+    if (!document.getElementById('reviewForm').reportValidity()) return;
+    sendReview('whatsapp');
+  });
+
+  document.getElementById('reviewForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    sendReview('email');
+  });
+</script>
+</body>
+</html>
